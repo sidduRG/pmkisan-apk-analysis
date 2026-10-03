@@ -56,4 +56,4 @@ The sample was obtained through a cyber police station and analysed with permiss
 
 ## Author
 
-[your name / GitHub handle], B.Tech CSE (Cybersecurity)
+Siddanagouda ([@sidduRG](https://github.com/sidduRG)), B.Tech CSE (Cybersecurity)
