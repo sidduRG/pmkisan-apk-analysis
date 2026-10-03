@@ -1,0 +1,10 @@
+# Never commit malware samples or payloads
+*.apk
+*.dex
+*.so
+*.dat
+*.bin
+*.xapk
+stage2_*/
+extracted/
+original/
