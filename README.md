@@ -48,6 +48,7 @@ README.md          this file
 docs/ANALYSIS.md   technical write-up
 iocs/iocs.md       hashes, package names, strings
 scripts/           offline decryption and unpacking helpers
+yara/              YARA detection rules (pmkisan.yar)
 ```
 
 ## Responsible disclosure
